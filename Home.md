@@ -6,3 +6,4 @@ This wiki will give access to all the technical details for the WDPForBrackets e
 
 * Quick overview video (in development)
 * How to install the plugin into Brackets.
+* How to report an issue.
