@@ -4,7 +4,7 @@ This wiki will give access to all the technical details for the WDPForBrackets e
 
 ### First things first
 
-* **[Install the extension in brackets](https://www.youtube.com/watch?v=1MkaeNNLiZ0)** -- lets install the plugin!
+* **[(VIDEO) Install the extension in brackets](https://www.youtube.com/watch?v=1MkaeNNLiZ0)** -- lets install the plugin!
 * **[Main README](https://github.com/mendix/WDPForBrackets/blob/master/README.md)** -- please read this first.
 * **[CONTRIBUTING](https://world.mendix.com/display/howto50/Contributing+to+a+GitHub+repository)** -- in case you'd like to hack on WDPForBrackets.
 * **[Troubleshooting](https://github.com/mendix/WDPForBrackets/wiki/Troubleshooting)** -- read this if you're having trouble running WDPForBrackets.
