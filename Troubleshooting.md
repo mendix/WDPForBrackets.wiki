@@ -1,8 +1,8 @@
-# Troubleshooting WDPForBrackets:
+## Troubleshooting WDPForBrackets:
 
 ... we are still working on feedback ...
 
-# Troubleshooting Brackets:
+## Troubleshooting Brackets:
 
 Brackets not working for you? Maybe the following will help:
 
