@@ -8,6 +8,7 @@ This wiki will give access to all the technical details for the WDPForBrackets e
 * **[Main README](https://github.com/mendix/WDPForBrackets/blob/master/README.md)** -- please read this first.
 * **[CONTRIBUTING](https://world.mendix.com/display/howto50/Contributing+to+a+GitHub+repository)** -- in case you'd like to hack on WDPForBrackets.
 * **[Troubleshooting](https://github.com/mendix/WDPForBrackets/wiki/Troubleshooting)** -- read this if you're having trouble running WDPForBrackets.
+* **[Roadmap](https://github.com/mendix/WDPForBrackets/wiki)** -- what are the future plans for this tool.
 
 ### Usage
 
