@@ -1,6 +1,7 @@
 Here you find the features we would like to implement in the future, ordered by what should be implemented first.
 
-## Move the CSS edit capabilities, to a new instance of the plugin specifically for UX design. 
+## Move the CSS edit capabilities
+CSS capabilities should be moved to a new instance of the plugin specifically for UX design. 
 
 ## Updating documentation on Wiki
 Before we start with further development we should first document all current available features in the Wiki. 
@@ -24,7 +25,8 @@ MxBuild should create the widgets.js in multiple environments. E.g. development 
 ## Fix Mendix caching issue in Brackets
 Brackets IFRAME isn't updated when pressing the refresh button.
 
-## Panel to edit CSS will be used to show remarks on encoding hints, like js errors, deprecations and recommendations.
+## Panel to edit CSS 
+Will be used to show remarks on encoding hints, like js errors, deprecations and recommendations.
 
 ## Split panel
 To view XML file and JS file next to each other.
