@@ -1,5 +1,8 @@
 Here you find the features we would like to implement in the future, ordered by what should be implemented first.
 
+## Edit of basic package.xml properties
+Will be removed for webinar, re-added and extended after webinar. 
+
 ## Move the CSS edit capabilities
 CSS capabilities should be moved to a new instance of the plugin specifically for UX design. 
 
