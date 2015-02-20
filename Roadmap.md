@@ -30,3 +30,6 @@ Will be used to show remarks on encoding hints, like js errors, deprecations and
 
 ## Split panel
 To view XML file and JS file next to each other.
+
+## Snippet capabilities
+Create code snippets and share-able.
