@@ -36,3 +36,6 @@ To view XML file and JS file next to each other.
 
 ## Snippet capabilities
 Create code snippets and share-able.
+
+## Minifying code
+To actually minify the JavaScript and CSS code.
