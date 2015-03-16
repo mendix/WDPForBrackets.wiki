@@ -3,6 +3,10 @@ Here you find the features we would like to implement in the future, ordered by 
 ## Edit of basic package.xml properties
 Will be removed for webinar, re-added and extended after webinar. 
 
+## Edit basic settings.
+Add the option to configure your source in the bottom panel for live preview.
+Define a production and a test environment.
+
 ## Move the CSS edit capabilities
 CSS capabilities should be moved to a new instance of the plugin specifically for UX design. 
 
