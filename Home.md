@@ -12,7 +12,7 @@ The wiki Roadmap has been replaced with a [public trello board](https://trello.c
 
 * **[(VIDEO) A webinar about installing and using the WDPForBrackets plugin in Adobe Brackets](https://www.youtube.com/watch?v=Jy_BnR06hwk)**
 
-![WDPForBrackets at trello.com](https://github.com/mendix/WDPForBrackets/blob/master/assets/video.png)
+![WDPForBrackets at trello.com](https://github.com/mendix/WDPForBrackets/blob/master/assets/video2.png)
 
 * **[Main README](https://github.com/mendix/WDPForBrackets/blob/master/README.md)** -- please read this first.
 * **[CONTRIBUTING](https://world.mendix.com/display/howto50/Contributing+to+a+GitHub+repository)** -- in case you'd like to hack on WDPForBrackets.
