@@ -2,6 +2,12 @@
 
 This wiki will give access to all the technical details for the WDPForBrackets extension. WDP stands for "Widget Development Plugin". The WDPForBrackets extension will turn [Adobe Brackets](http://brackets.io) into an IDE that will help you as a developer in the development of Custom Widgets for the Mendix platform.
 
+### The Public Roadmap
+
+The wiki Roadmap has been replaced with a public trello board, to make it easier for everyone to keep track of ongoing work.
+
+
+
 ### First things first
 
 * **[(VIDEO) Install the extension in brackets](https://www.youtube.com/watch?v=1MkaeNNLiZ0)** -- lets install the plugin!
