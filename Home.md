@@ -6,7 +6,7 @@ This wiki will give access to all the technical details for the WDPForBrackets e
 
 The wiki Roadmap has been replaced with a public trello board, to make it easier for everyone to keep track of ongoing work.
 
-
+![WDPForBrackets at trello.com](https://github.com/mendix/WDPForBrackets/blob/master/assets/trello.png)
 
 ### First things first
 
