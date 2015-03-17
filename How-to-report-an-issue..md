@@ -4,7 +4,7 @@ First, check out our **[Troubleshooting page](https://github.com/mendix/WDPForBr
 
 ### How to file a bug
 
-1. Go to our **[issue tracker on GitHub](https://github.com/adobe/brackets/issues)**
+1. Go to our **[issue tracker on GitHub](https://github.com/mendix/WDPForBrackets/issues)**
 2. Search for existing issues using the search field at the top of the page
 3. File a new issue _including the info listed below_
 4. Thanks a ton for helping make Brackets higher quality!
