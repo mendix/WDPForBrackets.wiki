@@ -23,4 +23,4 @@ The wiki Roadmap has been replaced with a [public trello board](https://trello.c
 
 * Quick overview video (in development)
 * How to install the plugin into Brackets.
-* [How to report an issue.](https://github.com/mendix/WDPForBrackets/wiki/How+to+report+an+issue)
+* [How to report an issue.](https://github.com/mendix/WDPForBrackets/wiki/How-to-report-an-issue.)
