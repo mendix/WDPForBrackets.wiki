@@ -1,6 +1,6 @@
 If you've found an issue with WDPForBrackets here's how to report the problem...
 
-First, check our **[Troubleshooting page](https://github.com/adobe/brackets/wiki/Troubleshooting)** for solutions to common problems.
+First, check out our **[Troubleshooting page](https://github.com/mendix/WDPForBrackets/wiki/Troubleshooting)**, also check out the Adobe Brackets **[Troubleshooting page](https://github.com/adobe/brackets/wiki/Troubleshooting)** for solutions to common problems.
 
 ### How to file a bug
 
