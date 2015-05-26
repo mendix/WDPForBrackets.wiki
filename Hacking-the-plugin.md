@@ -5,17 +5,17 @@ We will dive into the way we have organized our code and how we expect participa
 
 Lets u start with the directory structure and where we believe what should be placed in:
 
-![assets](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) assets
-![css](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) css
-![extension](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) extension
-![fonts](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) fonts
-![img](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) img
-![lib](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) lib [(Read more...)](https://github.com/mendix/WDPForBrackets/wiki/JavaScript-Managers)
-![node](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) node [(Read more...)](https://github.com/mendix/WDPForBrackets/wiki/NodeJS-Modules)
-![snippets](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) snippets
-![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) main.js
-![package](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) package.json
-![README](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) README.md
+-![assets](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) assets
+-![css](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) css
+-![extension](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) extension
+-![fonts](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) fonts
+-![img](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) img
+-![lib](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) lib [(Read more...)](https://github.com/mendix/WDPForBrackets/wiki/JavaScript-Managers)
+-![node](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) node [(Read more...)](https://github.com/mendix/WDPForBrackets/wiki/NodeJS-Modules)
+-![snippets](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) snippets
+-![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) main.js
+-![package](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) package.json
+-![README](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) README.md
 
 
 
