@@ -37,6 +37,8 @@ There is a separation of two types of JavaScript that is used inside the plugin.
 
 
 The extension folder is a folder from where we load other brackets plugins into brackets and external JavaScript libraries like toastr that are used inside brackets to make up the interface.
+
+
 Yes we load other brackets plugins here because we do not know if they are already installed through the extension manager of brackets and we need them to provide a proper IDE for building widgets.
 
 ## ![fonts](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) fonts
