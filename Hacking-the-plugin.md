@@ -13,7 +13,6 @@ Lets u start with the directory structure and where we believe what should be pl
 * ![img](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) img
 * ![lib](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) lib
 * ![node](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) node
-* ![node_modules](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) node_modules
 * ![snippets](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) snippets
 * ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) main.js
 * ![package](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) package.json
@@ -42,3 +41,14 @@ Yes we load other brackets plugins here because we do not know if they are alrea
 
 The fonts directory is where the font for font-awesome is located. We need this folder to also hold other glyph font icons, or in the future perhaps another webfont that is used through out the entire interface that the plugin provides.
 
+## ![img](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) img
+
+Assets is a folder where we place images used inside the documentation. The img folder is used for images that are rendered in the plugin inside brackets. We want to keep these separate.
+
+## ![lib](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) lib
+
+The lib folder is the most important folder of the plugin. And holds the JavaScript that make up the plugin to work inside brackets. These JavaScript files are executed inside the browser of the brackets-shell.
+
+## ![node](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) node
+
+The node folder holds the node_modules we have been downloaded with the npm package manager that are used inside NodeJS in the plugin to accomplish certain tasks. The plugin is able to connect to GitHub and get the latest release of the AppStoreWidgetBoilerplate for instance. And it is possble to execute Mendix. But also package a folder to a custom widget and do OS operations (copying files, renaming etc).
