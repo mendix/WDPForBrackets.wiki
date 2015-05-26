@@ -13,6 +13,7 @@ What you need to know in general is that these files make up the plugin. All fun
 
 The code in the node directory is a mid-layer that makes functions available inside the webbrowser inside the brackets-shell that execute NodeJS functionality. This is an important concept you must understand. We have illustrated this in the following graphic:
 
+![assets](https://github.com/mendix/WDPForBrackets/blob/master/assets/construction.png)
 
 ## ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) MendixCodeManager.js
 
