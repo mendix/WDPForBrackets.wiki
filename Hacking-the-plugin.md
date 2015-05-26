@@ -11,7 +11,7 @@ Lets u start with the directory structure and where we believe what should be pl
 * ![extension](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) extension
 * ![fonts](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) fonts
 * ![img](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) img
-* ![lib](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) lib
+* ![lib](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) lib [(READ MORE)](https://github.com/mendix/WDPForBrackets/wiki/JavaScript-Managers)
 * ![node](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) node
 * ![snippets](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) snippets
 * ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) main.js
