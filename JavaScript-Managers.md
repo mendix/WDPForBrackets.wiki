@@ -17,8 +17,18 @@ We are developing the possibility to configure the package.xml and properties.xm
 
 You are even able to click on the function and scroll to this function. The future of this functionality is that we will be able to help you rewrite your custom widget code to the latest and greatest code base. Showing you what is deprecated and seguesting alternative implementations.    
 
+This file also makes its possible for you to insert code snippets that are organized in the MendixSnippets.js file.
+
 ## ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) MendixCSSManager.js
+
+The CSS manager is a manager that is under development and can provide in the future a tool to manage CSS that you create for your Mendix Custom Widget.
+
 ## ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) MendixGitHubManager.js
+
+The GitHub manager is a manager that is used to download and execute the NodeJS code to get the AppStoreWidgetBoilerplate and rename directories, files and content of files.
+
 ## ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) MendixSnippets.js
+
+The GitHub manager is a manager that is used to download and execute the NodeJS code to get the AppStoreWidgetBoilerplate and rename directories, files and content of files.
 ## ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) MendixWorkshopManager.js
 ## ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) MendixWorkspaceManager.js
