@@ -55,4 +55,23 @@ The lib folder is the most important folder of the plugin. And holds the JavaScr
 
 ## ![node](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) node
 
-The node folder holds the node_modules we have been downloaded with the npm package manager that are used inside NodeJS in the plugin to accomplish certain tasks. The plugin is able to connect to GitHub and get the latest release of the AppStoreWidgetBoilerplate for instance. And has the ability to execute and start the Mendix Business Modeler. And also package a folder to a custom widget and do OS operations (copying files, renaming etc).
+The node folder holds the node_modules we have been downloaded with the npm package manager that are used inside NodeJS in the plugin to accomplish certain tasks. The plugin is able to connect to GitHub and get the latest release of the AppStoreWidgetBoilerplate for instance. 
+
+But also has the ability to execute and start the Mendix Business Modeler. And also package a folder to a custom widget and do OS operations (copying files, renaming etc).
+
+## ![snippets](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) snippets
+
+The plugin also provides a course you can follow to successfully create an advanced custom widget for the Mendix platform this is provided as is and should not be altered. It is very helpful to provide you with a base how to build custom widgets for the Mendix platform.
+
+## ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) main.js
+
+This is not a folder but the first file loaded by brackets to actually create the plugin inside the interface.
+A very important file.
+
+## ![package](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) package.json
+
+This is the package.json file used by Brackets Repository to be able to know that this is a brackets plugin. It tells about the author, version number etc.. you can find documentation about this in the [brackets wiki](https://github.com/adobe/brackets/wiki).
+
+## ![README](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) README.md
+
+The README.md file is used within GitHub.com to provide the repository with a description of what is inside it.
