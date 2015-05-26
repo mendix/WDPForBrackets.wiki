@@ -51,4 +51,4 @@ The lib folder is the most important folder of the plugin. And holds the JavaScr
 
 ## ![node](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) node
 
-The node folder holds the node_modules we have been downloaded with the npm package manager that are used inside NodeJS in the plugin to accomplish certain tasks. The plugin is able to connect to GitHub and get the latest release of the AppStoreWidgetBoilerplate for instance. And it is possble to execute Mendix. But also package a folder to a custom widget and do OS operations (copying files, renaming etc).
+The node folder holds the node_modules we have been downloaded with the npm package manager that are used inside NodeJS in the plugin to accomplish certain tasks. The plugin is able to connect to GitHub and get the latest release of the AppStoreWidgetBoilerplate for instance. And has the ability to execute and start the Mendix Business Modeler. And also package a folder to a custom widget and do OS operations (copying files, renaming etc).
