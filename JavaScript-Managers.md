@@ -9,6 +9,11 @@ If we take a look at the lib directory we will see the following files in there:
 - ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) MendixWorkshopManager.js
 - ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) MendixWorkspaceManager.js
 
+What you need to know in general is that these files make up the plugin. All functionality available. And they do that sometimes inside the script but also with the code in the node directory. 
+
+The code in the node directory is a mid-layer that makes functions available inside the webbrowser inside the brackets-shell that execute NodeJS functionality. This is an important concept you must understand. We have illustrated this in the following graphic:
+
+
 ## ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) MendixCodeManager.js
 
 The code manager is determining what the open file in brackets actually is. The code manager can recognize Mendix custom widget JavaScript files. Mendix package.xml and properties.xml files.
