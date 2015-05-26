@@ -1,6 +1,6 @@
 # MendixCodeManager.js
 
-This file description is a breakdown of the functionality that is inside this file.
+The description about the MendixCodeManager is a breakdown of the functionality that is inside this file.
 It shows the connections to other Mendix JavaScript managers and all the brackets managers that make up this file.
 
 We first need to load the following brackets managers.
