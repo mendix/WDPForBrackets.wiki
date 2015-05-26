@@ -15,3 +15,6 @@ Lets u start with the directory structure and where we believe what should be pl
 * ![node](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) node
 * ![node_modules](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) node_modules
 * ![snippets](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) snippets
+* ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) main.js
+* ![package](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) package.json
+* ![README](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) README.md
