@@ -21,7 +21,7 @@ The code manager is determining what the open file in brackets actually is. The 
 
 We are developing the possibility to configure the package.xml and properties.xml files. And have already implemented that a Mendix JavaScript file can be read. All functions that are available inside the script can be seen inside a special panel on the left top inside brackets.
 
-You are even able to click on the function and scroll to this function. The future of this functionality is that we will be able to help you rewrite your custom widget code to the latest and greatest code base. Showing you what is deprecated and seguesting alternative implementations.    
+You are even able to click on the function and scroll to this function. The future of this functionality is that we will be able to help you rewrite your custom widget code to the latest and greatest code base. Showing you what is deprecated and suggesting alternative implementations.    
 
 This file also makes its possible for you to insert code snippets that are organized in the MendixSnippets.js file.
 
