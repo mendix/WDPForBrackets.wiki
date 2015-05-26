@@ -3,7 +3,7 @@
 Within the following documentation you will learn how the plugin is setup from a technical perspective.
 We will dive into the way we have organized our code and how we expect participants to also extend the plugin if they wish to help in the development.
 
-Lets u start with the directory structure and where we believe what should be placed in:
+Lets u start with the directory structure and where we believe something should be placed in:
 
 - ![assets](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) assets
 - ![css](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) css
