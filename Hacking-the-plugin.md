@@ -23,9 +23,22 @@ Lets u start with the directory structure and where we believe what should be pl
 
 The assets folder is for images that are used inside our documentation you can add anything you need as long as it compliments the common goal to make it easier to find out how the plugin is working.
 
-## * ![css](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) css
+## ![css](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) css
 
 Our plugin is build up by HTML / JavaScript and CSS. All CSS that is used for the plugin is placed in this directory. You can find the font-awesome.css and main.css file in this directory. The font-awesome file is used for loading font-awesome. An external CSS library that gives some nice glyph icons that can be used in buttons and interface components. We use it inside the plugin for a number of buttons.
 
 
 The file main.css contains CSS that create the panels and buttons of our plugin.
+
+## ![extension](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) extension
+
+There is a separation of two types of JavaScript that is used inside the plugin. There is JavaScript that is executed inside the browser that is provided by the brackets-shell (the core of brackets) and there is JavaScript that is executed in NodeJS which is part of the brackets-shell.
+
+
+The extension folder is a folder from where we load other brackets plugins into brackets and external JavaScript libraries like toastr that are used inside brackets to make up the interface.
+Yes we load other brackets plugins here because we do not know if they are already installed through the extension manager of brackets and we need them to provide a proper IDE for building widgets.
+
+## ![fonts](https://github.com/mendix/WDPForBrackets/blob/master/assets/folder.png) fonts
+
+The fonts directory is where the font for font-awesome is located. We need this folder to also hold other glyph font icons, or in the future perhaps another webfont that is used through out the entire interface that the plugin provides.
+
