@@ -29,6 +29,12 @@ The GitHub manager is a manager that is used to download and execute the NodeJS 
 
 ## ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) MendixSnippets.js
 
-The GitHub manager is a manager that is used to download and execute the NodeJS code to get the AppStoreWidgetBoilerplate and rename directories, files and content of files.
+The snippets JavaScript file holds small pieces of code that help you develop Mendix Custom Widgets much faster. They are nice examples of the Mendix Client API.
+
 ## ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) MendixWorkshopManager.js
+
+The workshop manager manages the code examples and workshop that is inside the Brackets plugin that can be used inside an organization to help and understand the building of a complex custom widget.
+
 ## ![main](https://github.com/mendix/WDPForBrackets/blob/master/assets/brackets.png) MendixWorkspaceManager.js
+
+The workspace manager created the interface of the plugin.
